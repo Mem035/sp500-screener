@@ -21,7 +21,7 @@ A modular Python CLI that screens S&P 500 constituents using fundamental, trend-
 Requires Python 3.10+.
 
 ```bash
-git clone <your-repo-url>
+git clone <https://github.com/Mem035/sp500-screener>
 cd stock-screener
 
 python -m venv .venv
